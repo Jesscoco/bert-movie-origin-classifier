@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# PyTorch checkpoints
+checkpoint/
+*.pt
+*.pth
+
+# Dataset
+*.csv
+
+# Model cache
+.cache/
+huggingface/
+hf_cache/
+
+# Gradio temporary files
+gradio_cached_examples/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Python packaging
+pip-wheel-metadata/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
