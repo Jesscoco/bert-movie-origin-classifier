@@ -106,7 +106,9 @@ python demo.py
 ```
 
 Une interface web s'ouvre dans le navigateur. Entre un résumé de film en anglais et le modèle prédit son origine cinématographique.
-
+<p align="center">
+  <img width="1600" height="801" alt="Image" src="https://github.com/user-attachments/assets/d940bcda-631f-4a35-beeb-aace040ebcb2" />
+</p>
 > Le fichier `checkpoint/best_model.pt` doit exister avant de lancer `demo.py`.
 
 ---
