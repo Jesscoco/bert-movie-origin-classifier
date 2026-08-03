@@ -1,6 +1,6 @@
 # Classification de textes avec BERT - Wiki Movie Plots
 
-> Devoir de NLP - Master Finance Digitale 2025–2027  
+> model de NLP - Master Finance Digitale 2025–2027  
 > **Réalisé par** : Jessica SOSSOU & Anselme AMOUSSOU GUENOU
 
 ---
@@ -19,7 +19,7 @@ Entraîner un modèle **BERT** (`bert-base-cased`) pour effectuer une **classifi
 
 ```
 .
-├── devoir.py                        # Entraînement du modèle BERT
+├── model.py                        # Entraînement du modèle BERT
 ├── demo.py                          # Interface de démonstration (Gradio)
 ├── wiki_movie_plots_deduped.csv     # Dataset source
 ├── NLP_Bert_Dataset_2026.xlsx       # Dataset de référence du cours
@@ -58,7 +58,7 @@ pip install -r requirements.txt
 
 ## Dataset
 
-- **Source** : [Wiki Movie Plots - Kaggle](https://www.kaggle.com/datasets/jrobischon/wikipedia-movie-plots)
+- **Source** : [Wiki Movie Plots ](https://drive.google.com/file/d/1nnZC_zAd-h-AQcetm3heZNAj6hpZVEzZ/view?usp=drive_link)
 - **Fichier** : `wiki_movie_plots_deduped.csv`
 - **Colonnes utilisées** :
   - `Plot` → texte d'entrée
@@ -69,7 +69,7 @@ pip install -r requirements.txt
 ## Entraînement
 
 ```bash
-python devoir.py
+python model.py
 ```
 
 ### Hyperparamètres
