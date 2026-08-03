@@ -25,6 +25,9 @@ Entraîner un modèle **BERT** (`bert-base-cased`) pour effectuer une **classifi
 ├── NLP_Bert_Dataset_2026.xlsx       # Dataset de référence du cours
 ├── requirements.txt                 # Dépendances Python
 ├── .gitignore
+├── results_training_log.jpeg        # Log terminal de l'entraînement
+├── results_wandb_charts.jpeg        # Courbes W&B (loss & accuracy)
+├── results_gpu_metrics.jpeg         # Métriques GPU W&B
 └── checkpoint/
     └── best_model.pt                # Meilleur modèle sauvegardé (généré à l'entraînement)
 ```
